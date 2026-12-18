@@ -1,0 +1,7 @@
+﻿Equipo,Modo_escenario,reduccion_frecuencia_rf,reduccion_detencion_media_rd,fraccion_productiva_s,margen_CLP_h_m,costo_anual_tratamiento_CLP_Ctrat
+U-500-P-028,Temperatura rodamiento alta - conservador,0.2,0.15,0.75,,
+U-500-P-028,Temperatura rodamiento alta - objetivo,0.35,0.3,0.85,,
+U-300-P-036,Fuga sello mecánico - conservador,0.2,0.15,0.75,,
+U-300-P-036,Fuga sello mecánico - objetivo,0.35,0.3,0.85,,
+U-600-P-009,Cavitación - conservador,0.2,0.15,0.75,,
+U-600-P-009,Cavitación - objetivo,0.35,0.3,0.85,,
